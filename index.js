@@ -1,14 +1,34 @@
 //Question 1//
-alert("Welcome to my  website");
+var username;
 //Question 2//
-alert("Error! Please enter a valid Password");
+var myName ="Your full name";
 //Question 3//
-alert("Welcome to Js Land...\nHappy Coding!");
+var message;
+message="Hello World";
+alert(message);
 //Question 4//
-alert("Welcome to Js Land");
-//Question 5//
-console.log("Hello..I can run JS through my web browsers console");
+var studentName ="Jhone Doe";
+var studentage ="15 years old";
+var studentCourse = "Certified Mobile Application Development";
 
-function showalert() {
-    alert("JavaScript is working successfully!");
-}
+alert(studentName);
+alert(studentage);
+alert(studentCourse);
+
+//Question 5//
+var pizza=
+"PIZZA\nPIZZ/nPI\nP";
+alert(pizza);
+//Question 6//
+var email="example@example.com";
+alert("My email address is"+ email);
+//Question 7//
+var book="A smarter way to learn JavaScript";
+alert("I am trying to learn from the Book"+book);
+//Question 8//
+document.body.innerHTML+="<h2>Yah! I can write HTML content through JavaScript</h2>";
+//Question 9//
+var design=
+“▬▬▬▬▬▬▬▬▬ஜ۩۞۩ஜ▬▬▬▬▬▬▬▬▬”
+alert(design);
+document.write(design);
